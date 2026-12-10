@@ -11,10 +11,9 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Numclic">
 <meta property="og:title" content="Numclic | Ativação de marca e tecnologia para eventos"><meta property="og:description" content="Braço robótico que desenha caricaturas, robô humanoide, totens de foto e games interativos para feiras e eventos corporativos. Atendemos todo o Brasil."><meta property="og:url" content="https://www.numclicbrasil.com.br/"><meta property="og:image" content="https://www.numclicbrasil.com.br/og.jpg">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#040817">
-<link rel="preload" as="image" href="media/hero.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700;800;900&family=Sora:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hero.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/media/fonts/sec900.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/media/fonts/sora400.woff2" crossorigin>
+<style>@font-face{font-family:"Saira Extra Condensed";font-weight:700;font-style:normal;font-display:swap;src:url(/media/fonts/sec700.woff2) format("woff2")}@font-face{font-family:"Saira Extra Condensed";font-weight:800;font-style:normal;font-display:swap;src:url(/media/fonts/sec800.woff2) format("woff2")}@font-face{font-family:"Saira Extra Condensed";font-weight:900;font-style:normal;font-display:swap;src:url(/media/fonts/sec900.woff2) format("woff2")}@font-face{font-family:"Sora";font-weight:300 400;font-style:normal;font-display:swap;src:url(/media/fonts/sora400.woff2) format("woff2")}@font-face{font-family:"Sora";font-weight:500 600;font-style:normal;font-display:swap;src:url(/media/fonts/sora600.woff2) format("woff2")}@font-face{font-family:"JetBrains Mono";font-weight:400 500;font-style:normal;font-display:swap;src:url(/media/fonts/mono500.woff2) format("woff2")}</style>
 <style>
 /* Plano: mundo único e escuro. Tipo condensado gigante à esquerda, mídia real em "portais" verticais à direita, malha hexagonal (o tapete dos braços robóticos) como fundo. */
 :root{color-scheme:dark;--ink:#040817;--panel:#0A1230;--line:rgba(120,150,255,.22);--blue:#1F4DFF;--cyan:#5BE4FF;--paper:#EDF2FF;--mute:#93A0C8;--signal:#FF2E93;
@@ -32,10 +31,6 @@ p{margin:0}.wrap{max-width:82.5rem;margin:0 auto;padding:0 var(--gut)}
 section{position:relative}.sec-head{display:grid;gap:0.875rem;margin-bottom:clamp(1.75rem,5vw,3.5rem)}.sec-head h2{font-size:clamp(2.875rem,8vw,7rem)}.sec-head p{max-width:60ch;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<style data-fluid>html{font-size:clamp(1rem,min(calc(1rem + (100vw - 1440px)*.00625),2.0833vh),1.375rem);-webkit-text-size-adjust:100%;text-size-adjust:100%}.wrap{max-width:clamp(1320px,88vw,2200px)}</style></head>
-<body>
-<script>document.documentElement.classList.add('js')</script>
-
 <style>
 .pre{display:none}
 .js .pre{display:grid;place-items:center;position:fixed;inset:0;z-index:100;background:#000;clip-path:circle(150% at 50% 50%)}
@@ -64,18 +59,7 @@ main>section,main>div{position:relative;z-index:2}
 .clip video,.clip img{width:100%;height:100%;object-fit:cover}
 .clip figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 0.875rem 0.75rem;background:linear-gradient(transparent,#040817e6);font:500 0.6875rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
 figure{margin:0}
-</style>
-<div class="pre" id="pre" aria-hidden="true"><i></i><b id="prec">000</b><img src="media/logo.png" alt=""></div>
-<canvas id="gl" aria-hidden="true"></canvas>
-<header class="nav">
-  <a class="brand" href="#topo" aria-label="Numclic, início"><img src="media/logo.png" alt="Numclic Entretenimento" width="1200" height="418"></a>
-  <nav id="menu" aria-label="Seções do site"><a href="#experiencias">Experiências</a><a href="#catalogo">Catálogo</a><a href="#jogue">Arcade</a><a href="#cases">Cases</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
-  <a class="btn" href="https://wa.me/5516993994467?text=Ol%C3%A1%2C%20Numclic!%20Quero%20uma%20ativa%C3%A7%C3%A3o%20no%20meu%20evento.">WhatsApp</a>
-  <button class="mb" id="mb" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-</header>
-<main>
 
-<style>
 .gs .s1{height:240vh}
 .s1 .pin{background:var(--ink)}
 .h-vid{position:absolute;inset:0;--r:150;clip-path:circle(calc(var(--r)*1vmax) at 50% 50%);background:#000}
@@ -91,22 +75,7 @@ figure{margin:0}
 .h-sub{position:absolute;left:var(--gut);bottom:7vh;max-width:40ch;font-size:clamp(0.875rem,1.3vw,1.125rem);color:#D5DDF6}
 .h-scroll{position:absolute;right:var(--gut);bottom:7vh}
 @media (max-aspect-ratio:3/4){.h-vid video{width:100%;height:100%}.h-title{bottom:21vh;font-size:19.5vw}.h-scroll{display:none}}
-</style>
-<section class="s1" id="topo" data-bg="#040817">
-  <div class="pin">
-    <div class="h-vid">
-      <img class="blur" src="media/hero.jpg" alt="">
-      <video src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Robô humanoide da Numclic dançando em um evento"></video>
-      <div class="shade"></div>
-    </div>
-    <h1 class="h-title"><span><em>O seu evento</em></span><span><em>começa aqui.</em></span></h1>
-    <div class="h-ui"><div class="h-hud mono"><span>NC-01 · Robô humanoide</span><span class="live">Ao vivo no estande</span></div>
-    <p class="h-sub">Ativação de marca com robôs, inteligência artificial e jogos interativos para feiras, estandes e eventos corporativos em todo o Brasil.</p>
-    <div class="h-scroll mono">Role para entrar ↓</div></div>
-  </div>
-</section>
 
-<style>
 .gs .s2{height:420vh}
 .s2 .pin{display:grid;place-items:center;padding:5.625rem var(--gut)}
 .beat{text-align:center;max-width:75rem;margin:2.5rem auto}
@@ -120,21 +89,7 @@ figure{margin:0}
 .nums{display:flex;gap:clamp(1.125rem,3vw,2.75rem);margin-top:1.75rem;flex-wrap:wrap}
 .nums b{display:block;font:900 clamp(2.875rem,5.4vw,5.25rem)/.9 var(--display)}.nums span{font-size:0.8125rem;color:#DCE5FF}
 @media (max-aspect-ratio:3/4){.gs .beat{align-content:end;padding-bottom:7vh}.beat h2{font-size:19vw}}
-</style>
-<section class="s2" data-bg="#1438E8">
-  <div class="pin">
-    <div class="beat a"><p class="mono" style="color:#fff">Numclic · experiências e tecnologia para eventos</p><h2>Ninguém para<br><i>por um brinde.</i></h2></div>
-    <div class="beat b"><h2>Todo mundo para<br>por um robô.</h2></div>
-    <div class="beat c"><div>
-      <p class="mono" style="color:#fff">O que a gente faz</p>
-      <h3>Tecnologia que enche o estande</h3>
-      <p>O público para, participa, filma, posta e lembra da sua marca. A Numclic leva a experiência pronta: equipamento, operador, transporte, montagem e tudo com a sua identidade.</p>
-      <div class="nums"><div><b>+3.500</b><span>eventos</span></div><div><b>+13</b><span>estados</span></div><div><b>+100</b><span>marcas</span></div></div>
-    </div></div>
-  </div>
-</section>
 
-<style>
 .s3 .pin{display:flex;flex-direction:column;padding-top:4.875rem}
 .s3 header{padding:0 var(--gut) 1.125rem;display:flex;justify-content:space-between;align-items:end;gap:1.25rem;flex-wrap:wrap}
 .s3 header h2{font-size:clamp(2.5rem,5.6vw,5.625rem)}
@@ -148,22 +103,7 @@ figure{margin:0}
 .xc h3{font-size:clamp(1.75rem,2.6vw,2.5rem)}.xc p{font-size:0.8438rem;line-height:1.5;color:var(--mute);min-height:3em}
 .xc.end .m{display:grid;place-items:center;background:var(--blue);text-decoration:none}.xc.end .m span{font:900 clamp(3.75rem,7vw,6.875rem)/.85 var(--display);text-transform:uppercase;text-align:center}
 @media (max-aspect-ratio:3/4){.xc{flex-basis:74vw}}
-</style>
-<section class="s3" id="experiencias" data-bg="#040817">
-  <div class="pin">
-    <header><div><p class="mono">Experiências · equipamento real, em operação</p><h2>O que a gente leva pro seu estande</h2></div><p class="mono" style="color:var(--mute)">Continue rolando →</p></header>
-    <div class="track" id="track">
-      <article class="xc"><div class="m"><video data-auto src="media/braco.mp4" poster="media/braco.jpg" muted loop playsinline preload="none" aria-label="Braço robótico desenhando uma caricatura"></video><b>01</b></div><h3>Braço robótico caricatura</h3><p>A IA cria a caricatura no tema do evento e o braço desenha ao vivo.</p></article>
-      <article class="xc"><div class="m"><video data-auto src="media/corre.mp4" poster="media/corre.jpg" muted loop playsinline preload="none" aria-label="Robô humanoide correndo"></video><b>02</b></div><h3>Robô humanoide</h3><p>Anda, dança, conversa e posa pra foto com a camiseta da sua marca.</p></article>
-      <article class="xc"><div class="m"><video data-auto src="media/reflexo.mp4" poster="media/reflexo.jpg" muted loop playsinline preload="none" aria-label="Convidado jogando o Reflexo"></video><b>03</b></div><h3>Reflexo</h3><p>Os bastões caem do arco. Pegou todos, levou o brinde.</p></article>
-      <article class="xc"><div class="m"><video data-auto src="media/caca.mp4" poster="media/caca.jpg" muted loop playsinline preload="none" aria-label="Visitante puxando a alavanca do totem"></video><b>04</b></div><h3>Totem caça-prêmio</h3><p>Puxou a alavanca, girou. Ranking na tela e leads no relatório.</p></article>
-      <article class="xc"><div class="m"><img src="media/f-totem.webp" alt="Totem touch de 55 polegadas" loading="lazy"><b>05</b></div><h3>Totem touch 55"</h3><p>Jornada na tela que cadastra e leva o visitante pra próxima experiência.</p></article>
-      <article class="xc end"><a class="m" href="#catalogo"><span>+19 no<br>catálogo<br>↓</span></a><h3>Catálogo completo</h3><p>Foto, games, IA e brindes personalizados.</p></article>
-    </div>
-  </div>
-</section>
 
-<style>
 .gs .s4{height:460vh}
 .s4 .pin{padding:5.25rem var(--gut) 1.5rem;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.25rem,4vw,4.375rem);align-items:center}
 .s4 h2{font-size:clamp(2.875rem,7vw,7.5rem)}.s4 h2 i{font-style:normal;color:var(--cyan)}
@@ -179,48 +119,7 @@ figure{margin:0}
 .steps li{font-size:0.875rem;line-height:1.5;color:#C9D3F2}.steps li b{display:block;font:800 1.5rem/1 var(--display);text-transform:uppercase;color:#fff;margin-bottom:0.25rem}
 .gs .steps li:not(.on){display:none}
 @media (max-aspect-ratio:3/4){.s4 .pin{grid-template-columns:1fr;align-content:start;gap:0.875rem;padding-top:4.625rem}.call{display:none}.s4 .l{padding:0}.s4 h2{font-size:15vw}.card,.meter,.steps{width:min(58vw,15.625rem)}.meter{margin-top:0.875rem}.steps{width:100%;margin-top:0.75rem}}
-</style>
-<section class="s4" id="braco" data-bg="#000000">
-  <div class="pin">
-    <div class="l">
-      <div><p class="mono">Braço robótico caricatura</p><h2>Você rola.<br><i>O robô desenha.</i></h2></div>
-      <ul class="call"><li>Caneta de verdade, traço contínuo</li><li>IA gera a arte em segundos</li><li>Vários braços desenhando por mesa</li></ul>
-    </div>
-    <div>
-      <div class="card" aria-label="Caricatura sendo desenhada pelo braço robótico"><svg viewBox="0 0 300 400" role="img">
-            <rect width="300" height="36" fill="#1F4DFF"/><text x="150" y="24" text-anchor="middle" font-family="Saira Extra Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="19" letter-spacing="3" fill="#fff">SUA MARCA AQUI</text>
-            <rect y="356" width="300" height="44" fill="#1F4DFF"/><text x="16" y="384" font-family="Saira Extra Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="20" letter-spacing="1.5" fill="#fff">SEU EVENTO 2027</text><text x="284" y="383" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="1.5" fill="#cfe0ff">DESENHADO POR NUMCLIC</text>
-            <g id="art">
-              <path class="ln" d="M150 70C108 70 92 104 96 136c3 32 28 54 54 54s51-22 54-54c4-32-12-66-54-66Z"/>
-              <path class="ln" d="M100 116C96 80 126 56 158 60c32 2 50 26 46 60-10-18-28-26-44-22-16-12-44-4-60 18"/>
-              <path class="ln" d="M96 134c-10-4-12 16 0 18M204 134c10-4 12 16 0 18"/>
-              <path class="ln" d="M120 114c8-6 18-6 24-2M156 112c6-4 16-4 24 2"/>
-              <path class="ln" d="M124 130c4-8 14-8 18 0M158 130c4-8 14-8 18 0"/>
-              <path class="ln" d="M150 136c-4 10-4 16 3 16"/>
-              <path class="ln" d="M124 158c12 20 40 20 52 0-12 8-40 8-52 0Z"/>
-              <path class="ln" d="M132 188l-2 12c-26 4-38 18-40 44l-2 44h124l-2-44c-2-26-14-40-40-44l-2-12"/>
-              <path class="ln" d="M92 240c28 16 78 20 104 4M208 240c-28 16-78 20-104 4"/>
-              <path class="ln" d="M112 288l-2 44h30l6-36h8l6 36h30l-2-44"/>
-              <path class="ln" d="M110 332c-12 2-14 12-4 12h34v-12M160 332v12h36c10 0 8-10-4-12"/>
-              <path class="ln" d="M22 344h256"/>
-              <path class="ln" d="M34 344V226h40v118M34 246h40M44 226v-14h20v14"/>
-              <path class="ln" d="M246 214l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2Z"/>
-              <path class="ln" d="M232 344v-52h28v52M246 292v-22M226 96l4 8 8 2-8 3-4 8-3-8-8-3 8-2ZM60 92l3 6 6 2-6 2-3 6-2-6-6-2 6-2Z"/>
-            </g>
-            <g id="pen" style="display:none"><circle r="4.5" fill="#1F4DFF"/><path d="M0 0l10-34h9L7 1Z" fill="#10152B"/><rect x="8" y="-58" width="12" height="26" transform="rotate(16 14 -45)" fill="#EDF2FF" stroke="#10152B"/></g>
-          </svg></div>
-      <div class="meter" aria-hidden="true">Traço <span><i></i></span> <b id="pct">100%</b></div>
-      <ol class="steps">
-        <li class="on"><b>1. Foto no totem</b>O convidado tira a foto. O cadastro é opcional, quem decide é a sua marca.</li>
-        <li><b>2. A IA cria a caricatura</b>No tema do evento: o sonho do carro, a estrada, a Copa, o que a campanha pedir.</li>
-        <li><b>3. O braço desenha ao vivo</b>Traço por traço, na frente de todo mundo. É aqui que os celulares sobem.</li>
-        <li><b>4. A lembrança vai pra casa</b>Com a sua marca na moldura. Ninguém joga fora uma caricatura de si mesmo.</li>
-      </ol>
-    </div>
-  </div>
-</section>
 
-<style>
 .s5{background:#EEF2FF;color:#060B22;padding:clamp(4.375rem,10vw,10rem) 0;border-radius:clamp(1.25rem,4vw,3.5rem)}
 .s5 .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(1.75rem,5vw,5rem);align-items:start}
 .s5 .mono{color:var(--blue)}
@@ -233,31 +132,7 @@ figure{margin:0}
 .s5 .clip{border-color:#C3CDF0;position:sticky;top:5.625rem}
 .s5 .big{grid-column:1/-1;font:900 clamp(2.5rem,7.4vw,7.75rem)/.84 var(--display);text-transform:uppercase;margin-top:1.875rem}.s5 .big em{font-style:normal;color:var(--blue)}
 @media (max-width:860px){.s5 .wrap{grid-template-columns:1fr}.s5 .clip{position:relative;top:0;max-width:21.25rem}}
-</style>
-<section class="s5" data-bg="#040817">
-  <div class="wrap">
-    <div>
-      <p class="mono">Geração de leads</p>
-      <h2 data-rv>Do corredor pro seu CRM.</h2>
-      <p class="intro" data-rv>Cada experiência pode pedir o cadastro antes de começar. Quem decide é a sua marca.</p>
-      <ol>
-        <li data-rv><i>01</i><b>Atrai</b><span>Robô, luz e torcida. O estande vira o ponto mais cheio do pavilhão.</span></li>
-        <li data-rv><i>02</i><b>Cadastra</b><span>Nome, WhatsApp, e-mail, o que a campanha precisar. Opcional e do seu jeito.</span></li>
-        <li data-rv><i>03</i><b>Entrega</b><span>Caricatura, foto ou brinde gravado, com a sua marca, na mão do convidado.</span></li>
-        <li data-rv><i>04</i><b>Relata</b><span>Depois do evento você recebe o relatório com cada lead captado.</span></li>
-      </ol>
-    </div>
-    <figure class="clip" data-rv>
-      <video data-auto src="media/publico.mp4" poster="media/publico.jpg" muted loop playsinline preload="none" aria-label="Público filmando o robô da Numclic em uma feira"></video>
-      <figcaption>Feira do Empreendedor · o corredor parou pra filmar</figcaption>
-    </figure>
-  </div>
-  <div class="wrap">
-    <p class="big" data-rv><em>+6 mil</em> caricaturas em 7 dias, na Bienal do Livro.</p>
-  </div>
-</section>
 
-<style>
 .cases{padding:clamp(4rem,9vw,8.75rem) 0}
 .rows{border-top:1px solid var(--line)}
 .rows a,.rows div.r{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:baseline;padding:1.25rem 0.375rem;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,padding .25s}
@@ -269,31 +144,7 @@ figure{margin:0}
 .uf{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:2.125rem;align-items:center}
 .uf b{font:800 1.625rem/1 var(--display);padding:0.625rem 0.875rem;border:1px solid var(--line)}.uf span{font-size:0.875rem;color:var(--mute);margin-right:0.5rem}
 @media (max-width:760px){.rows div.r{grid-template-columns:1fr;gap:0.25rem}}
-</style>
-<section class="cases" id="cases">
-  <div class="wrap">
-    <div class="sec-head"><p class="mono">Cases · 2026</p><h2>Onde a Numclic já fez o corredor parar</h2></div>
-    <div class="rows">
-      <div class="r"><h3>Bienal do Livro</h3><span>Braço robótico caricatura</span><em>+6 mil caricaturas em 7 dias</em></div>
-      <div class="r"><h3>Web Summit Rio</h3><span>Kamino · braço robótico caricatura</span><em>Caricatura exclusiva para cada visitante</em></div>
-      <div class="r"><h3>Agrishow</h3><span>Máquina de soco e braço robótico tema Copa</span><em>Estande transformado em arena</em></div>
-      <div class="r"><h3>Fenatran</h3><span>Master Driver Brasil · braço robótico caricatura</span><em>Cada motorista virou personagem</em></div>
-      <div class="r"><h3>Feira do Empreendedor</h3><span>Ademicon · totem touch e braço robótico</span><em>O sonho do visitante virou desenho</em></div>
-      <div class="r"><h3>Coopercitrus 50 anos</h3><span>Syngenta · Foto Mosaico</span><em>Centenas de fotos, uma só imagem</em></div>
-      <div class="r"><h3>Senac Empreenda</h3><span>Robô humanoide, braço robótico e Reflexo</span><em>Três ativações no mesmo evento</em></div>
-    </div>
-    <div class="reel" tabindex="0" aria-label="Fotos de eventos, role para o lado">
-      <figure><div class="clip"><img src="media/f-master.webp" alt="Braços robóticos no estande da Master Driver Brasil na Fenatran" loading="lazy"><figcaption>Fenatran · Master Driver Brasil</figcaption></div></figure>
-      <figure><div class="clip"><img src="media/f-caricatura.webp" alt="Caricatura desenhada pelo braço robótico com a moldura da marca" loading="lazy"><figcaption>A lembrança que vai pra casa</figcaption></div></figure>
-      <figure><div class="clip"><img src="media/f-ademicon.webp" alt="Mesa com três braços robóticos no estande da Ademicon" loading="lazy"><figcaption>Feira do Empreendedor · Ademicon</figcaption></div></figure>
-      <figure><div class="clip"><img src="media/f-braco-close.webp" alt="Braços robóticos Numclic desenhando caricaturas" loading="lazy"><figcaption>Três braços, três caricaturas por vez</figcaption></div></figure>
-      <figure><div class="clip"><img src="media/f-braco-mesa.webp" alt="Mesa personalizada com a marca do cliente e braços robóticos" loading="lazy"><figcaption>Mesa envelopada com a marca</figcaption></div></figure>
-    </div>
-    <div class="uf"><span>Por onde passamos em 2026:</span><b>SP</b><b>RJ</b><b>MG</b><b>ES</b><b>MT</b><b>MS</b><b>PR</b><b>RN</b></div>
-  </div>
-</section>
 
-<style>
 .cat{padding:0 0 clamp(4rem,9vw,8.125rem)}
 .chips{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.375rem}
 .chips button{all:unset;cursor:pointer;padding:0.5625rem 1rem;border:1px solid var(--line);font:500 0.75rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
@@ -303,38 +154,7 @@ figure{margin:0}
 .cat li:hover{background:var(--panel)}.cat li[hidden]{display:none}
 .cat li small{font:500 0.6562rem var(--mono);letter-spacing:.14em;color:var(--cyan)}
 .cat li h3 a{color:inherit;text-decoration:none}.cat li h3 a:hover{color:var(--cyan)}.cat li h3{font-size:1.875rem;margin:0.5rem 0}.cat li p{font-size:0.8438rem;line-height:1.55;color:var(--mute)}
-</style>
-<section class="cat" id="catalogo">
-  <div class="wrap">
-    <div class="sec-head"><p class="mono">Catálogo completo</p><h2>E mais 19 jeitos de lotar o estande</h2><p>Toque em um equipamento com o botão "Como funciona" para assistir ao vídeo sem sair da página.</p></div>
-    <div class="chips" role="group" aria-label="Filtrar catálogo">
-      <button aria-pressed="true" data-f="all">Tudo</button><button aria-pressed="false" data-f="foto">Foto</button><button aria-pressed="false" data-f="game">Games</button><button aria-pressed="false" data-f="ia">IA e brindes</button>
-    </div>
-    <ul id="catlist">
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/foto-mosaico">Foto Mosaico</a></h3><p>Cada convidado leva uma foto e cola a outra no painel, que vira uma única imagem da marca.</p></li>
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/espelho-magico">Espelho Mágico</a></h3><p>Foto impressa na hora com moldura personalizada e envio por QR code ou WhatsApp.</p></li>
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/selfclic">Selfclic</a></h3><p>Totem de fotos com impressão em polaroid, tirinha ou 10x15 e cópia no celular.</p></li>
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/cabine-de-fotos">Cabine de fotos</a></h3><p>Cabine envelopada com a marca, câmera profissional e foto impressa na hora.</p></li>
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/totem-retro">Totem Retrô</a></h3><p>A tirinha clássica com a arte da marca e página de download personalizada.</p></li>
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/foto-boton">Foto Bóton</a></h3><p>A foto vira bóton de alfinete, prensado na frente do convidado.</p></li>
-      <li data-c="foto"><small>VÍDEO</small><h3><a href="equipamentos/180-invertido">180 Invertido</a></h3><p>Vídeo com efeito, música e cenário da marca, entregue por QR code na hora.</p></li>
-      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/polaroid-adesiva">Polaroid adesiva</a></h3><p>Foto autodestacável para colar no álbum personalizado da ação.</p></li>
-      <li data-c="ia"><small>IA</small><h3><a href="equipamentos/animeclic">Animeclic</a></h3><p>A IA transforma o convidado em personagem de animação, em tempo real no telão.</p></li>
-      <li data-c="ia"><small>BRINDE</small><h3><a href="equipamentos/gravacao-a-laser">Gravação a laser</a></h3><p>O laser grava o nome do convidado no brinde, ao vivo, já com a logo da marca.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/grua-de-brindes">Grua de brindes</a></h3><p>O convidado joga, pesca a bolinha personalizada e leva o brinde.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/painel-de-led-interativo">Painel de LED interativo</a></h3><p>Jogo da memória, futebol com bola de verdade e outros games, com ranking.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/gamer-agilidade">Gamer Agilidade</a></h3><p>Os botões acendem em ordem aleatória. Bateu a meta, ganhou.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/berro-wall">Berro Wall</a></h3><p>Quem grita mais alto marca mais pontos. O medidor de decibéis vira espetáculo.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/box-machine">Box Machine</a></h3><p>Máquina de soco com placar digital e disputa pelo recorde do dia.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/martelo-de-forca">Martelo de Força</a></h3><p>Torre envelopada, placar digital e promotor animando a torcida.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/cabine-de-vento">Cabine de Vento</a></h3><p>Cupons voando, tempo cronometrado e um premiado escondido no meio.</p></li>
-      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/grua-humana">Grua Humana</a></h3><p>Aqui o gancho é o convidado: ele é suspenso para pescar o prêmio.</p></li>
-      <li data-c="ia"><small>IMERSÃO</small><h3><a href="equipamentos/realidade-virtual">Realidade virtual</a></h3><p>Experiências imersivas em VR para apresentar produto, fábrica ou campanha.</p></li>
-    </ul>
-  </div>
-</section>
 
-<style>
 .arc{padding:clamp(4rem,9vw,8.125rem) 0;background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .g-tabs{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:clamp(1.375rem,4vw,2.75rem)}
 .g-tabs button{all:unset;cursor:pointer;padding:0.75rem 1.125rem;border:1px solid var(--line);font:800 1.375rem/1 var(--display);letter-spacing:.03em;text-transform:uppercase;color:var(--mute);transition:color .2s,border-color .2s,background .2s}
@@ -378,7 +198,245 @@ figure{margin:0}
 .pw{position:relative;height:1.875rem;border:1px solid var(--line);background:linear-gradient(90deg,#0b1535,var(--blue) 42%,var(--signal) 50%,var(--blue) 58%,#0b1535)}
 .pw i{position:absolute;top:-0.375rem;bottom:-0.375rem;width:0.375rem;margin-left:-3px;background:#fff;left:0}
 @media (max-width:900px){.g-panel{grid-template-columns:1fr}.g-info h3{font-size:13vw}.g-tabs button{font-size:1.1875rem;padding:0.625rem 0.8125rem}}
-</style>
+
+.ig{padding:0 0 clamp(4rem,9vw,8.125rem)}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:0.875rem}
+.ig a{display:grid;gap:0.875rem;align-content:space-between;min-height:13.125rem;padding:1.375rem;border:1px solid var(--line);background:var(--panel);text-decoration:none;transition:border-color .25s,transform .25s}
+.ig a:hover{border-color:var(--cyan);transform:translateY(-0.25rem)}
+.ig a q{quotes:none;font:700 1.875rem/1 var(--display);text-transform:uppercase;text-wrap:balance}
+.ig a span{display:flex;justify-content:space-between;gap:0.5rem;font:500 0.6875rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.ig a span i{font-style:normal;color:var(--cyan)}
+
+.faq{padding:clamp(4rem,9vw,8.125rem) 0}
+.faq dl{margin:0;border-top:1px solid var(--line);max-width:61.25rem}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1.125rem;align-items:baseline;padding:1.25rem 0.375rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{font-size:clamp(1.75rem,3.4vw,2.875rem)}
+.faq summary::after{content:"+";font:300 2.125rem/1 var(--body);color:var(--cyan);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0.375rem 1.5rem;max-width:70ch;color:#C9D3F2}
+
+.ctt{padding:clamp(4rem,9vw,8.75rem) 0;background:linear-gradient(180deg,#07103A,var(--ink));border-top:1px solid var(--line)}
+.ctt .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(1.75rem,5vw,5rem);align-items:start}
+.ctt h2{font-size:clamp(3.5rem,9.6vw,9.375rem);margin:0.875rem 0 1.25rem}.ctt h2 i{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--cyan)}
+.ctt .side{display:grid;grid-template-columns:9.375rem 1fr;gap:1.25rem;align-items:end;margin-top:1.875rem}
+.ctt .side .clip{aspect-ratio:9/14}
+.ctt dl{margin:0;display:grid;gap:0.75rem;font-size:0.9375rem}.ctt dt{font:500 0.6875rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}.ctt dd{margin:0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:0.875rem;padding:clamp(1.125rem,3vw,2rem);border:1px solid var(--line);background:rgba(10,18,48,.7)}
+form label{display:grid;gap:0.375rem;font:500 0.6875rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+form .full{grid-column:1/-1}
+input,select{width:100%;padding:0.8125rem 0.75rem;background:var(--ink);border:1px solid var(--line);color:var(--paper);font:400 0.9375rem var(--body);border-radius:0}
+input:focus,select:focus{outline:2px solid var(--cyan);outline-offset:0}
+form .btn{justify-content:center}form small{color:var(--mute);font-size:0.7812rem}
+footer{border-top:1px solid var(--line);padding:1.625rem 0;font-size:0.8125rem;color:var(--mute)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem}
+footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--paper)}
+@media (max-width:900px){.ctt .wrap{grid-template-columns:1fr}}@media (max-width:520px){form{grid-template-columns:1fr}.ctt .side{grid-template-columns:6.875rem 1fr}}
+
+.fin{height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;background:#000}
+.fin video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;filter:saturate(1.2)}
+.fin::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,56,232,.55),rgba(4,8,23,.9))}
+.fin h2{position:relative;z-index:2;line-height:0}.fin h2 img{display:block;width:min(86vw,93.75rem);height:auto}
+.fin .ft{position:absolute;z-index:2;left:var(--gut);right:var(--gut);bottom:1.375rem;display:flex;justify-content:space-between;gap:0.75rem;flex-wrap:wrap}
+.fin .ft.top{bottom:auto;top:4.875rem}
+.ftl{position:relative;z-index:2;background:#02040e;border-top:1px solid var(--line);padding:2.125rem 0 2.5rem;font-size:0.8438rem;color:var(--mute)}.ftl nav{display:flex;flex-wrap:wrap;gap:0.5rem 1.375rem;margin-bottom:1rem}.ftl a{color:var(--paper);text-decoration:none}.ftl a:hover{color:var(--cyan)}.ftl .eq{display:grid;grid-template-columns:repeat(auto-fill,minmax(13.125rem,1fr));gap:0.375rem 1.125rem;margin:0 0 1.375rem;padding:0 0 1.375rem;border-bottom:1px solid var(--line);list-style:none}.ftl h2{font-size:1.625rem;margin:0 0 0.75rem;color:var(--paper)}
+.pl{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:0.5rem;margin-top:0.75rem;padding:0.5rem 0.75rem;border:1px solid var(--cyan);font:500 0.6875rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);transition:background .2s,color .2s}
+.pl::before{content:"";border-left:0.5rem solid currentColor;border-top:0.3125rem solid transparent;border-bottom:0.3125rem solid transparent}
+.hasv{cursor:pointer}.hasv:hover .pl,.pl:hover,.pl:focus-visible{background:var(--cyan);color:var(--ink)}
+.xc .pl{margin-top:0;align-self:flex-start}
+.vm{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:1rem;background:rgba(2,4,14,.9);backdrop-filter:blur(0.625rem);-webkit-backdrop-filter:blur(0.625rem)}
+.vm[hidden]{display:none}
+.vm-in{display:flex;align-items:flex-end;gap:clamp(1rem,3vw,2.75rem);max-width:100%}
+.vm video{display:block;height:min(84vh,56.25rem);height:min(84svh,56.25rem);aspect-ratio:9/16;max-width:92vw;background:#000;border:1px solid var(--line);box-shadow:0 2.5rem 7.5rem rgba(0,0,0,.7)}
+.vm-b{max-width:21.25rem;padding-bottom:0.5rem}.vm-b h3{font-size:clamp(2.125rem,4vw,3.75rem);margin:0.625rem 0 1.125rem}
+.vm-n{display:flex;gap:0.5rem;margin-top:0.875rem}.vm-n button{all:unset;cursor:pointer;padding:0.625rem 0.875rem;border:1px solid var(--line);font:500 0.6875rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper)}
+.vm-n button:hover,.vm-n button:focus-visible{border-color:var(--cyan);color:var(--cyan)}
+.vm-x{all:unset;cursor:pointer;position:absolute;top:0.875rem;right:1rem;width:2.875rem;height:2.875rem;display:grid;place-items:center;border:1px solid var(--line);background:rgba(4,8,23,.8);font:300 1.875rem/1 var(--body);color:#fff}
+.vm-x:hover,.vm-x:focus-visible{border-color:var(--cyan);color:var(--cyan)}
+@media (max-width:760px){.vm-in{flex-direction:column;align-items:stretch;gap:0.625rem}.vm video{height:auto;width:min(92vw,calc(68svh*9/16));margin:0 auto}.vm-b{max-width:none;padding:0}.vm-b h3{font-size:1.875rem;margin:0.25rem 0 0.625rem}.vm-b .mono{display:none}.vm-b .btn{padding:0.75rem 1rem;font-size:0.875rem}.vm-n{margin-top:0.5rem}}
+
+/* telas grandes e pequenas: o mesmo desenho, do celular ao monitor largo */
+.nav.open nav{pointer-events:auto}
+.xc{flex-basis:clamp(15.625rem,27vw,40rem)}
+.ctt dl{min-width:0}.ctt dd{overflow-wrap:anywhere}
+.h-sub{right:var(--gut)}
+@media (max-width:520px){.ctt .side{grid-template-columns:5.25rem minmax(0,1fr);gap:0.875rem}.ctt dl{font-size:0.875rem}}
+.ig-grid{grid-template-columns:repeat(auto-fill,minmax(max(17.5rem,30%),1fr))}
+@media (min-width:1100px){.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.75rem,5vw,5.625rem);align-items:start}.faq .sec-head{position:sticky;top:6.875rem;margin:0}.faq .sec-head h2{font-size:clamp(2.875rem,5.6vw,7rem)}.faq dl{max-width:none}}
+@media (min-aspect-ratio:3/4){.card,.meter,.steps{width:min(100%,clamp(18.75rem,26vw,35rem),calc((100svh - 18.75rem)*.75))}}
+@media (max-aspect-ratio:3/4){.xc{flex-basis:74vw}
+.card,.meter{width:max(8.75rem,min(60vw,32.5rem,calc((100svh - 27vw - 16.375rem)*.75)));margin-left:0;margin-right:auto}.steps{width:100%}}
+</style><style data-fluid>html{font-size:clamp(1rem,min(calc(1rem + (100vw - 1440px)*.00625),2.0833vh),1.375rem);-webkit-text-size-adjust:100%;text-size-adjust:100%}.wrap{max-width:clamp(1320px,88vw,2200px)}</style></head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<div class="pre" id="pre" aria-hidden="true"><i></i><b id="prec">000</b><img src="media/logo-s.webp" alt="" width="400" height="141"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="#topo" aria-label="Numclic, início"><img src="media/logo-s.webp" alt="Numclic Entretenimento" width="400" height="141"></a>
+  <nav id="menu" aria-label="Seções do site"><a href="#experiencias">Experiências</a><a href="#catalogo">Catálogo</a><a href="#jogue">Arcade</a><a href="#cases">Cases</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+  <a class="btn" href="https://wa.me/5516993994467?text=Ol%C3%A1%2C%20Numclic!%20Quero%20uma%20ativa%C3%A7%C3%A3o%20no%20meu%20evento.">WhatsApp</a>
+  <button class="mb" id="mb" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+<main>
+
+<section class="s1" id="topo" data-bg="#040817">
+  <div class="pin">
+    <div class="h-vid">
+      <img class="blur" src="media/hero.webp" alt="" fetchpriority="high">
+      <video poster="media/hero.webp" autoplay muted loop playsinline preload="auto" aria-label="Robô humanoide da Numclic dançando em um evento"><source src="media/hero.mp4" type="video/mp4" media="(min-width:900px)"><source src="media/hero-m.mp4" type="video/mp4"></video>
+      <div class="shade"></div>
+    </div>
+    <h1 class="h-title"><span><em>O seu evento</em></span><span><em>começa aqui.</em></span></h1>
+    <div class="h-ui"><div class="h-hud mono"><span>NC-01 · Robô humanoide</span><span class="live">Ao vivo no estande</span></div>
+    <p class="h-sub">Ativação de marca com robôs, inteligência artificial e jogos interativos para feiras, estandes e eventos corporativos em todo o Brasil.</p>
+    <div class="h-scroll mono">Role para entrar ↓</div></div>
+  </div>
+</section>
+
+<section class="s2" data-bg="#1438E8">
+  <div class="pin">
+    <div class="beat a"><p class="mono" style="color:#fff">Numclic · experiências e tecnologia para eventos</p><h2>Ninguém para<br><i>por um brinde.</i></h2></div>
+    <div class="beat b"><h2>Todo mundo para<br>por um robô.</h2></div>
+    <div class="beat c"><div>
+      <p class="mono" style="color:#fff">O que a gente faz</p>
+      <h3>Tecnologia que enche o estande</h3>
+      <p>O público para, participa, filma, posta e lembra da sua marca. A Numclic leva a experiência pronta: equipamento, operador, transporte, montagem e tudo com a sua identidade.</p>
+      <div class="nums"><div><b>+3.500</b><span>eventos</span></div><div><b>+13</b><span>estados</span></div><div><b>+100</b><span>marcas</span></div></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="s3" id="experiencias" data-bg="#040817">
+  <div class="pin">
+    <header><div><p class="mono">Experiências · equipamento real, em operação</p><h2>O que a gente leva pro seu estande</h2></div><p class="mono" style="color:var(--mute)">Continue rolando →</p></header>
+    <div class="track" id="track">
+      <article class="xc"><div class="m"><video data-auto src="media/braco.mp4" data-poster="media/braco.webp" muted loop playsinline preload="none" aria-label="Braço robótico desenhando uma caricatura"></video><b>01</b></div><h3>Braço robótico caricatura</h3><p>A IA cria a caricatura no tema do evento e o braço desenha ao vivo.</p></article>
+      <article class="xc"><div class="m"><video data-auto src="media/corre.mp4" data-poster="media/corre.webp" muted loop playsinline preload="none" aria-label="Robô humanoide correndo"></video><b>02</b></div><h3>Robô humanoide</h3><p>Anda, dança, conversa e posa pra foto com a camiseta da sua marca.</p></article>
+      <article class="xc"><div class="m"><video data-auto src="media/reflexo.mp4" data-poster="media/reflexo.webp" muted loop playsinline preload="none" aria-label="Convidado jogando o Reflexo"></video><b>03</b></div><h3>Reflexo</h3><p>Os bastões caem do arco. Pegou todos, levou o brinde.</p></article>
+      <article class="xc"><div class="m"><video data-auto src="media/caca.mp4" data-poster="media/caca.webp" muted loop playsinline preload="none" aria-label="Visitante puxando a alavanca do totem"></video><b>04</b></div><h3>Totem caça-prêmio</h3><p>Puxou a alavanca, girou. Ranking na tela e leads no relatório.</p></article>
+      <article class="xc"><div class="m"><img src="media/f-totem.webp" alt="Totem touch de 55 polegadas" loading="lazy"><b>05</b></div><h3>Totem touch 55"</h3><p>Jornada na tela que cadastra e leva o visitante pra próxima experiência.</p></article>
+      <article class="xc end"><a class="m" href="#catalogo"><span>+19 no<br>catálogo<br>↓</span></a><h3>Catálogo completo</h3><p>Foto, games, IA e brindes personalizados.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="s4" id="braco" data-bg="#000000">
+  <div class="pin">
+    <div class="l">
+      <div><p class="mono">Braço robótico caricatura</p><h2>Você rola.<br><i>O robô desenha.</i></h2></div>
+      <ul class="call"><li>Caneta de verdade, traço contínuo</li><li>IA gera a arte em segundos</li><li>Vários braços desenhando por mesa</li></ul>
+    </div>
+    <div>
+      <div class="card" role="img" aria-label="Caricatura sendo desenhada pelo braço robótico"><svg viewBox="0 0 300 400" role="img">
+            <rect width="300" height="36" fill="#1F4DFF"/><text x="150" y="24" text-anchor="middle" font-family="Saira Extra Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="19" letter-spacing="3" fill="#fff">SUA MARCA AQUI</text>
+            <rect y="356" width="300" height="44" fill="#1F4DFF"/><text x="16" y="384" font-family="Saira Extra Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="20" letter-spacing="1.5" fill="#fff">SEU EVENTO 2027</text><text x="284" y="383" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="1.5" fill="#cfe0ff">DESENHADO POR NUMCLIC</text>
+            <g id="art">
+              <path class="ln" d="M150 70C108 70 92 104 96 136c3 32 28 54 54 54s51-22 54-54c4-32-12-66-54-66Z"/>
+              <path class="ln" d="M100 116C96 80 126 56 158 60c32 2 50 26 46 60-10-18-28-26-44-22-16-12-44-4-60 18"/>
+              <path class="ln" d="M96 134c-10-4-12 16 0 18M204 134c10-4 12 16 0 18"/>
+              <path class="ln" d="M120 114c8-6 18-6 24-2M156 112c6-4 16-4 24 2"/>
+              <path class="ln" d="M124 130c4-8 14-8 18 0M158 130c4-8 14-8 18 0"/>
+              <path class="ln" d="M150 136c-4 10-4 16 3 16"/>
+              <path class="ln" d="M124 158c12 20 40 20 52 0-12 8-40 8-52 0Z"/>
+              <path class="ln" d="M132 188l-2 12c-26 4-38 18-40 44l-2 44h124l-2-44c-2-26-14-40-40-44l-2-12"/>
+              <path class="ln" d="M92 240c28 16 78 20 104 4M208 240c-28 16-78 20-104 4"/>
+              <path class="ln" d="M112 288l-2 44h30l6-36h8l6 36h30l-2-44"/>
+              <path class="ln" d="M110 332c-12 2-14 12-4 12h34v-12M160 332v12h36c10 0 8-10-4-12"/>
+              <path class="ln" d="M22 344h256"/>
+              <path class="ln" d="M34 344V226h40v118M34 246h40M44 226v-14h20v14"/>
+              <path class="ln" d="M246 214l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2Z"/>
+              <path class="ln" d="M232 344v-52h28v52M246 292v-22M226 96l4 8 8 2-8 3-4 8-3-8-8-3 8-2ZM60 92l3 6 6 2-6 2-3 6-2-6-6-2 6-2Z"/>
+            </g>
+            <g id="pen" style="display:none"><circle r="4.5" fill="#1F4DFF"/><path d="M0 0l10-34h9L7 1Z" fill="#10152B"/><rect x="8" y="-58" width="12" height="26" transform="rotate(16 14 -45)" fill="#EDF2FF" stroke="#10152B"/></g>
+          </svg></div>
+      <div class="meter" aria-hidden="true">Traço <span><i></i></span> <b id="pct">100%</b></div>
+      <ol class="steps">
+        <li class="on"><b>1. Foto no totem</b>O convidado tira a foto. O cadastro é opcional, quem decide é a sua marca.</li>
+        <li><b>2. A IA cria a caricatura</b>No tema do evento: o sonho do carro, a estrada, a Copa, o que a campanha pedir.</li>
+        <li><b>3. O braço desenha ao vivo</b>Traço por traço, na frente de todo mundo. É aqui que os celulares sobem.</li>
+        <li><b>4. A lembrança vai pra casa</b>Com a sua marca na moldura. Ninguém joga fora uma caricatura de si mesmo.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="s5" data-bg="#040817">
+  <div class="wrap">
+    <div>
+      <p class="mono">Geração de leads</p>
+      <h2 data-rv>Do corredor pro seu CRM.</h2>
+      <p class="intro" data-rv>Cada experiência pode pedir o cadastro antes de começar. Quem decide é a sua marca.</p>
+      <ol>
+        <li data-rv><i>01</i><b>Atrai</b><span>Robô, luz e torcida. O estande vira o ponto mais cheio do pavilhão.</span></li>
+        <li data-rv><i>02</i><b>Cadastra</b><span>Nome, WhatsApp, e-mail, o que a campanha precisar. Opcional e do seu jeito.</span></li>
+        <li data-rv><i>03</i><b>Entrega</b><span>Caricatura, foto ou brinde gravado, com a sua marca, na mão do convidado.</span></li>
+        <li data-rv><i>04</i><b>Relata</b><span>Depois do evento você recebe o relatório com cada lead captado.</span></li>
+      </ol>
+    </div>
+    <figure class="clip" data-rv>
+      <video data-auto src="media/publico.mp4" data-poster="media/publico.webp" muted loop playsinline preload="none" aria-label="Público filmando o robô da Numclic em uma feira"></video>
+      <figcaption>Feira do Empreendedor · o corredor parou pra filmar</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <p class="big" data-rv><em>+6 mil</em> caricaturas em 7 dias, na Bienal do Livro.</p>
+  </div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap">
+    <div class="sec-head"><p class="mono">Cases · 2026</p><h2>Onde a Numclic já fez o corredor parar</h2></div>
+    <div class="rows">
+      <div class="r"><h3>Bienal do Livro</h3><span>Braço robótico caricatura</span><em>+6 mil caricaturas em 7 dias</em></div>
+      <div class="r"><h3>Web Summit Rio</h3><span>Kamino · braço robótico caricatura</span><em>Caricatura exclusiva para cada visitante</em></div>
+      <div class="r"><h3>Agrishow</h3><span>Máquina de soco e braço robótico tema Copa</span><em>Estande transformado em arena</em></div>
+      <div class="r"><h3>Fenatran</h3><span>Master Driver Brasil · braço robótico caricatura</span><em>Cada motorista virou personagem</em></div>
+      <div class="r"><h3>Feira do Empreendedor</h3><span>Ademicon · totem touch e braço robótico</span><em>O sonho do visitante virou desenho</em></div>
+      <div class="r"><h3>Coopercitrus 50 anos</h3><span>Syngenta · Foto Mosaico</span><em>Centenas de fotos, uma só imagem</em></div>
+      <div class="r"><h3>Senac Empreenda</h3><span>Robô humanoide, braço robótico e Reflexo</span><em>Três ativações no mesmo evento</em></div>
+    </div>
+    <div class="reel" tabindex="0" aria-label="Fotos de eventos, role para o lado">
+      <figure><div class="clip"><img src="media/f-master.webp" alt="Braços robóticos no estande da Master Driver Brasil na Fenatran" loading="lazy"><figcaption>Fenatran · Master Driver Brasil</figcaption></div></figure>
+      <figure><div class="clip"><img src="media/f-caricatura.webp" alt="Caricatura desenhada pelo braço robótico com a moldura da marca" loading="lazy"><figcaption>A lembrança que vai pra casa</figcaption></div></figure>
+      <figure><div class="clip"><img src="media/f-ademicon.webp" alt="Mesa com três braços robóticos no estande da Ademicon" loading="lazy"><figcaption>Feira do Empreendedor · Ademicon</figcaption></div></figure>
+      <figure><div class="clip"><img src="media/f-braco-close.webp" alt="Braços robóticos Numclic desenhando caricaturas" loading="lazy"><figcaption>Três braços, três caricaturas por vez</figcaption></div></figure>
+      <figure><div class="clip"><img src="media/f-braco-mesa.webp" alt="Mesa personalizada com a marca do cliente e braços robóticos" loading="lazy"><figcaption>Mesa envelopada com a marca</figcaption></div></figure>
+    </div>
+    <div class="uf"><span>Por onde passamos em 2026:</span><b>SP</b><b>RJ</b><b>MG</b><b>ES</b><b>MT</b><b>MS</b><b>PR</b><b>RN</b></div>
+  </div>
+</section>
+
+<section class="cat" id="catalogo">
+  <div class="wrap">
+    <div class="sec-head"><p class="mono">Catálogo completo</p><h2>E mais 19 jeitos de lotar o estande</h2><p>Toque em um equipamento com o botão "Como funciona" para assistir ao vídeo sem sair da página.</p></div>
+    <div class="chips" role="group" aria-label="Filtrar catálogo">
+      <button aria-pressed="true" data-f="all">Tudo</button><button aria-pressed="false" data-f="foto">Foto</button><button aria-pressed="false" data-f="game">Games</button><button aria-pressed="false" data-f="ia">IA e brindes</button>
+    </div>
+    <ul id="catlist">
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/foto-mosaico">Foto Mosaico</a></h3><p>Cada convidado leva uma foto e cola a outra no painel, que vira uma única imagem da marca.</p></li>
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/espelho-magico">Espelho Mágico</a></h3><p>Foto impressa na hora com moldura personalizada e envio por QR code ou WhatsApp.</p></li>
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/selfclic">Selfclic</a></h3><p>Totem de fotos com impressão em polaroid, tirinha ou 10x15 e cópia no celular.</p></li>
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/cabine-de-fotos">Cabine de fotos</a></h3><p>Cabine envelopada com a marca, câmera profissional e foto impressa na hora.</p></li>
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/totem-retro">Totem Retrô</a></h3><p>A tirinha clássica com a arte da marca e página de download personalizada.</p></li>
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/foto-boton">Foto Bóton</a></h3><p>A foto vira bóton de alfinete, prensado na frente do convidado.</p></li>
+      <li data-c="foto"><small>VÍDEO</small><h3><a href="equipamentos/180-invertido">180 Invertido</a></h3><p>Vídeo com efeito, música e cenário da marca, entregue por QR code na hora.</p></li>
+      <li data-c="foto"><small>FOTO</small><h3><a href="equipamentos/polaroid-adesiva">Polaroid adesiva</a></h3><p>Foto autodestacável para colar no álbum personalizado da ação.</p></li>
+      <li data-c="ia"><small>IA</small><h3><a href="equipamentos/animeclic">Animeclic</a></h3><p>A IA transforma o convidado em personagem de animação, em tempo real no telão.</p></li>
+      <li data-c="ia"><small>BRINDE</small><h3><a href="equipamentos/gravacao-a-laser">Gravação a laser</a></h3><p>O laser grava o nome do convidado no brinde, ao vivo, já com a logo da marca.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/grua-de-brindes">Grua de brindes</a></h3><p>O convidado joga, pesca a bolinha personalizada e leva o brinde.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/painel-de-led-interativo">Painel de LED interativo</a></h3><p>Jogo da memória, futebol com bola de verdade e outros games, com ranking.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/gamer-agilidade">Gamer Agilidade</a></h3><p>Os botões acendem em ordem aleatória. Bateu a meta, ganhou.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/berro-wall">Berro Wall</a></h3><p>Quem grita mais alto marca mais pontos. O medidor de decibéis vira espetáculo.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/box-machine">Box Machine</a></h3><p>Máquina de soco com placar digital e disputa pelo recorde do dia.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/martelo-de-forca">Martelo de Força</a></h3><p>Torre envelopada, placar digital e promotor animando a torcida.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/cabine-de-vento">Cabine de Vento</a></h3><p>Cupons voando, tempo cronometrado e um premiado escondido no meio.</p></li>
+      <li data-c="game"><small>GAME</small><h3><a href="equipamentos/grua-humana">Grua Humana</a></h3><p>Aqui o gancho é o convidado: ele é suspenso para pescar o prêmio.</p></li>
+      <li data-c="ia"><small>IMERSÃO</small><h3><a href="equipamentos/realidade-virtual">Realidade virtual</a></h3><p>Experiências imersivas em VR para apresentar produto, fábrica ou campanha.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section class="arc" id="jogue">
   <div class="wrap">
     <div class="sec-head"><p class="mono">Arcade Numclic · jogue agora, direto no site</p><h2>Sinta o que o seu público sente</h2><p>Seis ativações em versão de bolso. No evento, cada uma roda no equipamento de verdade, com a sua marca, ranking no telão e cadastro de cada jogador.</p></div>
@@ -467,15 +525,6 @@ figure{margin:0}
 </section>
 
 
-<style>
-.ig{padding:0 0 clamp(4rem,9vw,8.125rem)}
-.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:0.875rem}
-.ig a{display:grid;gap:0.875rem;align-content:space-between;min-height:13.125rem;padding:1.375rem;border:1px solid var(--line);background:var(--panel);text-decoration:none;transition:border-color .25s,transform .25s}
-.ig a:hover{border-color:var(--cyan);transform:translateY(-0.25rem)}
-.ig a q{quotes:none;font:700 1.875rem/1 var(--display);text-transform:uppercase;text-wrap:balance}
-.ig a span{display:flex;justify-content:space-between;gap:0.5rem;font:500 0.6875rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.ig a span i{font-style:normal;color:var(--cyan)}
-</style>
 <section class="ig" id="instagram">
   <div class="wrap">
     <div class="sec-head"><p class="mono">Instagram · @numclic · perfil verificado</p><h2>Direto do nosso feed</h2><p>Quase 10 mil pessoas acompanham os bastidores de cada montagem. Toque em um post para assistir no Instagram.</p></div>
@@ -490,17 +539,6 @@ figure{margin:0}
   </div>
 </section>
 
-<style>
-.faq{padding:clamp(4rem,9vw,8.125rem) 0}
-.faq dl{margin:0;border-top:1px solid var(--line);max-width:61.25rem}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1.125rem;align-items:baseline;padding:1.25rem 0.375rem}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary h3{font-size:clamp(1.75rem,3.4vw,2.875rem)}
-.faq summary::after{content:"+";font:300 2.125rem/1 var(--body);color:var(--cyan);transition:transform .25s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 0.375rem 1.5rem;max-width:70ch;color:#C9D3F2}
-</style>
 <section class="faq" id="duvidas">
   <div class="wrap">
     <div class="sec-head"><p class="mono">Dúvidas frequentes</p><h2>Antes de fechar a sua ativação</h2></div>
@@ -515,23 +553,6 @@ figure{margin:0}
   </div>
 </section>
 
-<style>
-.ctt{padding:clamp(4rem,9vw,8.75rem) 0;background:linear-gradient(180deg,#07103A,var(--ink));border-top:1px solid var(--line)}
-.ctt .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(1.75rem,5vw,5rem);align-items:start}
-.ctt h2{font-size:clamp(3.5rem,9.6vw,9.375rem);margin:0.875rem 0 1.25rem}.ctt h2 i{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--cyan)}
-.ctt .side{display:grid;grid-template-columns:9.375rem 1fr;gap:1.25rem;align-items:end;margin-top:1.875rem}
-.ctt .side .clip{aspect-ratio:9/14}
-.ctt dl{margin:0;display:grid;gap:0.75rem;font-size:0.9375rem}.ctt dt{font:500 0.6875rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}.ctt dd{margin:0}
-form{display:grid;grid-template-columns:1fr 1fr;gap:0.875rem;padding:clamp(1.125rem,3vw,2rem);border:1px solid var(--line);background:rgba(10,18,48,.7)}
-form label{display:grid;gap:0.375rem;font:500 0.6875rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-form .full{grid-column:1/-1}
-input,select{width:100%;padding:0.8125rem 0.75rem;background:var(--ink);border:1px solid var(--line);color:var(--paper);font:400 0.9375rem var(--body);border-radius:0}
-input:focus,select:focus{outline:2px solid var(--cyan);outline-offset:0}
-form .btn{justify-content:center}form small{color:var(--mute);font-size:0.7812rem}
-footer{border-top:1px solid var(--line);padding:1.625rem 0;font-size:0.8125rem;color:var(--mute)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem}
-footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--paper)}
-@media (max-width:900px){.ctt .wrap{grid-template-columns:1fr}}@media (max-width:520px){form{grid-template-columns:1fr}.ctt .side{grid-template-columns:6.875rem 1fr}}
-</style>
 <section class="ctt" id="contato">
   <div class="wrap">
     <div>
@@ -539,7 +560,7 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
       <h2>A agenda corre. <i>Garanta a sua data.</i></h2>
       <p style="color:#C9D3F2;max-width:46ch">Conte como é o seu evento. A gente responde com a ativação certa, a personalização e o valor fechado.</p>
       <div class="side">
-        <figure class="clip"><video data-auto src="media/corre.mp4" poster="media/corre.jpg" muted loop playsinline preload="none" aria-label="Robô humanoide da Numclic correndo"></video></figure>
+        <figure class="clip"><video data-auto src="media/corre.mp4" data-poster="media/corre.webp" muted loop playsinline preload="none" aria-label="Robô humanoide da Numclic correndo"></video></figure>
         <dl>
           <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5516993994467">(16) 99399-4467</a></dd></div>
           <div><dt>E-mail</dt><dd><a href="mailto:numcliccomercial@gmail.com">numcliccomercial@gmail.com</a></dd></div>
@@ -561,41 +582,16 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
   </div>
 </section>
 
-<style>
-.fin{height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;background:#000}
-.fin video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;filter:saturate(1.2)}
-.fin::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,56,232,.55),rgba(4,8,23,.9))}
-.fin h2{position:relative;z-index:2;line-height:0}.fin h2 img{display:block;width:min(86vw,93.75rem);height:auto}
-.fin .ft{position:absolute;z-index:2;left:var(--gut);right:var(--gut);bottom:1.375rem;display:flex;justify-content:space-between;gap:0.75rem;flex-wrap:wrap}
-.fin .ft.top{bottom:auto;top:4.875rem}
-</style>
 <section class="fin" data-bg="#040817">
-  <video data-auto src="media/hero.mp4" poster="media/hero.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <video data-auto src="media/hero.mp4" data-poster="media/hero.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
   <div class="ft top mono"><span>O seu evento começa aqui</span><span>Atendimento em todo o Brasil</span></div>
-  <h2 id="wm"><img src="media/logo.png" alt="Numclic Entretenimento" width="1200" height="418"></h2>
+  <h2 id="wm"><img src="media/logo.webp" alt="Numclic Entretenimento" width="1200" height="422" loading="lazy" decoding="async"></h2>
   <div class="ft mono"><span>© 2026 Numclic Entretenimento</span><span>Ribeirão Preto · SP</span><span>www.numclicbrasil.com.br</span></div>
 </section>
 <footer class="ftl"><div class="wrap"><h2>Todas as experiências</h2><ul class="eq"><li><a href="equipamentos/braco-robotico-caricatura">Braço robótico caricatura para eventos</a></li><li><a href="equipamentos/robo-humanoide">Robô humanoide para eventos</a></li><li><a href="equipamentos/reflexo">Reflexo para eventos</a></li><li><a href="equipamentos/totem-gamer">Totem gamer para eventos</a></li><li><a href="equipamentos/totem-touch">Totem touch 55 polegadas para eventos</a></li><li><a href="equipamentos/foto-mosaico">Foto Mosaico para eventos</a></li><li><a href="equipamentos/espelho-magico">Espelho Mágico para eventos</a></li><li><a href="equipamentos/selfclic">Selfclic para eventos</a></li><li><a href="equipamentos/cabine-de-fotos">Cabine de fotos para eventos</a></li><li><a href="equipamentos/totem-retro">Totem Retrô para eventos</a></li><li><a href="equipamentos/foto-boton">Foto Bóton para eventos</a></li><li><a href="equipamentos/180-invertido">180 Invertido para eventos</a></li><li><a href="equipamentos/polaroid-adesiva">Polaroid adesiva para eventos</a></li><li><a href="equipamentos/animeclic">Animeclic para eventos</a></li><li><a href="equipamentos/gravacao-a-laser">Gravação a laser ao vivo para eventos</a></li><li><a href="equipamentos/grua-de-brindes">Grua de brindes para eventos</a></li><li><a href="equipamentos/painel-de-led-interativo">Painel de LED interativo para eventos</a></li><li><a href="equipamentos/gamer-agilidade">Gamer Agilidade com botões para eventos</a></li><li><a href="equipamentos/berro-wall">Berro Wall para eventos</a></li><li><a href="equipamentos/box-machine">Box Machine para eventos</a></li><li><a href="equipamentos/martelo-de-forca">Martelo de Força para eventos</a></li><li><a href="equipamentos/cabine-de-vento">Cabine de Vento para eventos</a></li><li><a href="equipamentos/grua-humana">Grua Humana para eventos</a></li><li><a href="equipamentos/realidade-virtual">Realidade virtual para eventos</a></li></ul><nav aria-label="Rodapé"><a href="#topo">Início</a><a href="#experiencias">Experiências</a><a href="#catalogo">Catálogo</a><a href="#jogue">Arcade</a><a href="#cases">Cases</a><a href="#instagram">Instagram</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav><p>Numclic Entretenimento · ativação de marca, robótica e gamificação para eventos · Ribeirão Preto/SP · atendimento em todo o Brasil</p></div></footer>
-<style>.ftl{position:relative;z-index:2;background:#02040e;border-top:1px solid var(--line);padding:2.125rem 0 2.5rem;font-size:0.8438rem;color:var(--mute)}.ftl nav{display:flex;flex-wrap:wrap;gap:0.5rem 1.375rem;margin-bottom:1rem}.ftl a{color:var(--paper);text-decoration:none}.ftl a:hover{color:var(--cyan)}.ftl .eq{display:grid;grid-template-columns:repeat(auto-fill,minmax(13.125rem,1fr));gap:0.375rem 1.125rem;margin:0 0 1.375rem;padding:0 0 1.375rem;border-bottom:1px solid var(--line);list-style:none}.ftl h2{font-size:1.625rem;margin:0 0 0.75rem;color:var(--paper)}</style>
 </main>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.numclicbrasil.com.br/#org", "name": "Numclic Entretenimento", "url": "https://www.numclicbrasil.com.br/", "logo": "https://www.numclicbrasil.com.br/media/logo.png", "image": "https://www.numclicbrasil.com.br/og.jpg", "description": "Braço robótico que desenha caricaturas, robô humanoide, totens de foto e games interativos para feiras e eventos corporativos. Atendemos todo o Brasil.", "telephone": "+55-16-99399-4467", "email": "numcliccomercial@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Ribeirão Preto", "addressRegion": "SP", "addressCountry": "BR"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "sameAs": ["https://www.instagram.com/numclic/", "https://www.youtube.com/channel/UC-mWF7zsCPW34VJevqAru_g", "https://www.facebook.com/numcliccabinefotografica"]}, {"@type": "WebSite", "@id": "https://www.numclicbrasil.com.br/#site", "url": "https://www.numclicbrasil.com.br/", "name": "Numclic", "inLanguage": "pt-BR", "publisher": {"@id": "https://www.numclicbrasil.com.br/#org"}}, {"@type": "ItemList", "name": "Experiências e ativações para eventos", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Braço robótico caricatura", "url": "https://www.numclicbrasil.com.br/equipamentos/braco-robotico-caricatura"}, {"@type": "ListItem", "position": 2, "name": "Robô humanoide", "url": "https://www.numclicbrasil.com.br/equipamentos/robo-humanoide"}, {"@type": "ListItem", "position": 3, "name": "Reflexo", "url": "https://www.numclicbrasil.com.br/equipamentos/reflexo"}, {"@type": "ListItem", "position": 4, "name": "Totem gamer", "url": "https://www.numclicbrasil.com.br/equipamentos/totem-gamer"}, {"@type": "ListItem", "position": 5, "name": "Totem touch 55 polegadas", "url": "https://www.numclicbrasil.com.br/equipamentos/totem-touch"}, {"@type": "ListItem", "position": 6, "name": "Foto Mosaico", "url": "https://www.numclicbrasil.com.br/equipamentos/foto-mosaico"}, {"@type": "ListItem", "position": 7, "name": "Espelho Mágico", "url": "https://www.numclicbrasil.com.br/equipamentos/espelho-magico"}, {"@type": "ListItem", "position": 8, "name": "Selfclic", "url": "https://www.numclicbrasil.com.br/equipamentos/selfclic"}, {"@type": "ListItem", "position": 9, "name": "Cabine de fotos", "url": "https://www.numclicbrasil.com.br/equipamentos/cabine-de-fotos"}, {"@type": "ListItem", "position": 10, "name": "Totem Retrô", "url": "https://www.numclicbrasil.com.br/equipamentos/totem-retro"}, {"@type": "ListItem", "position": 11, "name": "Foto Bóton", "url": "https://www.numclicbrasil.com.br/equipamentos/foto-boton"}, {"@type": "ListItem", "position": 12, "name": "180 Invertido", "url": "https://www.numclicbrasil.com.br/equipamentos/180-invertido"}, {"@type": "ListItem", "position": 13, "name": "Polaroid adesiva", "url": "https://www.numclicbrasil.com.br/equipamentos/polaroid-adesiva"}, {"@type": "ListItem", "position": 14, "name": "Animeclic", "url": "https://www.numclicbrasil.com.br/equipamentos/animeclic"}, {"@type": "ListItem", "position": 15, "name": "Gravação a laser ao vivo", "url": "https://www.numclicbrasil.com.br/equipamentos/gravacao-a-laser"}, {"@type": "ListItem", "position": 16, "name": "Grua de brindes", "url": "https://www.numclicbrasil.com.br/equipamentos/grua-de-brindes"}, {"@type": "ListItem", "position": 17, "name": "Painel de LED interativo", "url": "https://www.numclicbrasil.com.br/equipamentos/painel-de-led-interativo"}, {"@type": "ListItem", "position": 18, "name": "Gamer Agilidade com botões", "url": "https://www.numclicbrasil.com.br/equipamentos/gamer-agilidade"}, {"@type": "ListItem", "position": 19, "name": "Berro Wall", "url": "https://www.numclicbrasil.com.br/equipamentos/berro-wall"}, {"@type": "ListItem", "position": 20, "name": "Box Machine", "url": "https://www.numclicbrasil.com.br/equipamentos/box-machine"}, {"@type": "ListItem", "position": 21, "name": "Martelo de Força", "url": "https://www.numclicbrasil.com.br/equipamentos/martelo-de-forca"}, {"@type": "ListItem", "position": 22, "name": "Cabine de Vento", "url": "https://www.numclicbrasil.com.br/equipamentos/cabine-de-vento"}, {"@type": "ListItem", "position": 23, "name": "Grua Humana", "url": "https://www.numclicbrasil.com.br/equipamentos/grua-humana"}, {"@type": "ListItem", "position": 24, "name": "Realidade virtual", "url": "https://www.numclicbrasil.com.br/equipamentos/realidade-virtual"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Em quais cidades a Numclic atende?", "acceptedAnswer": {"@type": "Answer", "text": "Em todo o Brasil. A base fica em Ribeirão Preto/SP e a operação já passou por mais de 13 estados, sempre com transporte, montagem e operador inclusos."}}, {"@type": "Question", "name": "O que está incluso na contratação?", "acceptedAnswer": {"@type": "Answer", "text": "Equipamento, operador ou promotor, transporte, montagem, personalização com a sua marca, cadastro dos participantes e relatório de leads depois do evento."}}, {"@type": "Question", "name": "Dá para personalizar a ativação com a minha marca?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Envelopamento do equipamento, telas, molduras das fotos, brindes e até a regra do jogo são feitos com a identidade da sua marca."}}, {"@type": "Question", "name": "Como funciona a captação de leads?", "acceptedAnswer": {"@type": "Answer", "text": "Antes de jogar ou tirar a foto, o visitante pode fazer um cadastro rápido. Ele é opcional e é a sua marca quem decide. Depois do evento você recebe o relatório com cada contato."}}, {"@type": "Question", "name": "Qual ativação é ideal para o meu estande?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do espaço e do objetivo. Em um estande pequeno cabem, por exemplo, o braço robótico caricatura, um totem touch ou a grua de brindes. Conte como é o seu evento pelo WhatsApp e indicamos a melhor opção."}}, {"@type": "Question", "name": "Quanto custa uma ativação de marca?", "acceptedAnswer": {"@type": "Answer", "text": "O valor depende do equipamento, da quantidade de dias e da cidade do evento. Envie o briefing pelo WhatsApp e a proposta chega com o valor fechado."}}]}]}</script>
 
-<style>
-.pl{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:0.5rem;margin-top:0.75rem;padding:0.5rem 0.75rem;border:1px solid var(--cyan);font:500 0.6875rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);transition:background .2s,color .2s}
-.pl::before{content:"";border-left:0.5rem solid currentColor;border-top:0.3125rem solid transparent;border-bottom:0.3125rem solid transparent}
-.hasv{cursor:pointer}.hasv:hover .pl,.pl:hover,.pl:focus-visible{background:var(--cyan);color:var(--ink)}
-.xc .pl{margin-top:0;align-self:flex-start}
-.vm{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:1rem;background:rgba(2,4,14,.9);backdrop-filter:blur(0.625rem);-webkit-backdrop-filter:blur(0.625rem)}
-.vm[hidden]{display:none}
-.vm-in{display:flex;align-items:flex-end;gap:clamp(1rem,3vw,2.75rem);max-width:100%}
-.vm video{display:block;height:min(84vh,56.25rem);height:min(84svh,56.25rem);aspect-ratio:9/16;max-width:92vw;background:#000;border:1px solid var(--line);box-shadow:0 2.5rem 7.5rem rgba(0,0,0,.7)}
-.vm-b{max-width:21.25rem;padding-bottom:0.5rem}.vm-b h3{font-size:clamp(2.125rem,4vw,3.75rem);margin:0.625rem 0 1.125rem}
-.vm-n{display:flex;gap:0.5rem;margin-top:0.875rem}.vm-n button{all:unset;cursor:pointer;padding:0.625rem 0.875rem;border:1px solid var(--line);font:500 0.6875rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper)}
-.vm-n button:hover,.vm-n button:focus-visible{border-color:var(--cyan);color:var(--cyan)}
-.vm-x{all:unset;cursor:pointer;position:absolute;top:0.875rem;right:1rem;width:2.875rem;height:2.875rem;display:grid;place-items:center;border:1px solid var(--line);background:rgba(4,8,23,.8);font:300 1.875rem/1 var(--body);color:#fff}
-.vm-x:hover,.vm-x:focus-visible{border-color:var(--cyan);color:var(--cyan)}
-@media (max-width:760px){.vm-in{flex-direction:column;align-items:stretch;gap:0.625rem}.vm video{height:auto;width:min(92vw,calc(68svh*9/16));margin:0 auto}.vm-b{max-width:none;padding:0}.vm-b h3{font-size:1.875rem;margin:0.25rem 0 0.625rem}.vm-b .mono{display:none}.vm-b .btn{padding:0.75rem 1rem;font-size:0.875rem}.vm-n{margin-top:0.5rem}}
-</style>
 <div class="vm" id="vm" hidden role="dialog" aria-modal="true" aria-labelledby="vmt">
   <button class="vm-x" id="vmx" type="button" aria-label="Fechar vídeo">×</button>
   <div class="vm-in">
@@ -607,22 +603,8 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
   </div>
 </div>
 
-<style>
-/* telas grandes e pequenas: o mesmo desenho, do celular ao monitor largo */
-.nav.open nav{pointer-events:auto}
-.xc{flex-basis:clamp(15.625rem,27vw,40rem)}
-.ctt dl{min-width:0}.ctt dd{overflow-wrap:anywhere}
-.h-sub{right:var(--gut)}
-@media (max-width:520px){.ctt .side{grid-template-columns:5.25rem minmax(0,1fr);gap:0.875rem}.ctt dl{font-size:0.875rem}}
-.ig-grid{grid-template-columns:repeat(auto-fill,minmax(max(17.5rem,30%),1fr))}
-@media (min-width:1100px){.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.75rem,5vw,5.625rem);align-items:start}.faq .sec-head{position:sticky;top:6.875rem;margin:0}.faq .sec-head h2{font-size:clamp(2.875rem,5.6vw,7rem)}.faq dl{max-width:none}}
-@media (min-aspect-ratio:3/4){.card,.meter,.steps{width:min(100%,clamp(18.75rem,26vw,35rem),calc((100svh - 18.75rem)*.75))}}
-@media (max-aspect-ratio:3/4){.xc{flex-basis:74vw}
-.card,.meter{width:max(8.75rem,min(60vw,32.5rem,calc((100svh - 27vw - 16.375rem)*.75)));margin-left:0;margin-right:auto}.steps{width:100%}}
-</style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="media/lib/gsap.min.js"></script>
+<script src="media/lib/ScrollTrigger.min.js"></script>
 <script>
 (function(){
   var D=document,root=D.documentElement;
@@ -634,9 +616,12 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
   setTimeout(killPre,5000);
 
   /* vídeos: tocam só quando aparecem */
+  if(!('IntersectionObserver' in window))$$('video[data-poster]').forEach(function(v){v.poster=v.dataset.poster});
   if('IntersectionObserver' in window){
     var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload==='none')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.15});
     $$('video[data-auto]').forEach(function(v){vo.observe(v)});
+    var po=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;if(v.dataset.poster)v.poster=v.dataset.poster;po.unobserve(v)}})},{rootMargin:'900px'});
+    $$('video[data-poster]').forEach(function(v){po.observe(v)});
   }
   /* menu do celular e barra do topo */
   var nav=$('.nav'),mb=$('#mb'),s5=$('.s5'),fin=$('.fin');
@@ -813,9 +798,9 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
   var c={v:0},prec=$('#prec');
   gsap.set('.h-title em',{yPercent:110});
   gsap.timeline({onComplete:killPre})
-    .to(c,{v:100,duration:1.5,ease:'power2.inOut',onUpdate:function(){prec.textContent=('00'+Math.round(c.v)).slice(-3)}})
-    .to(pre,{clipPath:'circle(0% at 50% 50%)',duration:.9,ease:'power3.inOut'})
-    .to('.h-title em',{yPercent:0,duration:1.1,stagger:.12,ease:'power4.out'},'-=.55')
+    .to(c,{v:100,duration:.6,ease:'power2.inOut',onUpdate:function(){prec.textContent=('00'+Math.round(c.v)).slice(-3)}})
+    .to(pre,{clipPath:'circle(0% at 50% 50%)',duration:.6,ease:'power3.inOut'})
+    .to('.h-title em',{yPercent:0,duration:.9,stagger:.1,ease:'power4.out'},'-=.5')
     .from('.h-hud,.h-sub,.h-scroll',{opacity:0,y:16,duration:.7,stagger:.08},'-=.7');
 
   /* cor de fundo acompanha a cena */
@@ -856,6 +841,7 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
   addEventListener('load',function(){ScrollTrigger.refresh()});if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){ScrollTrigger.refresh()});
 
   /* braço robótico em 3D que acompanha a rolagem */
+  function boot3D(){
   if(!window.THREE)return;
   var cv=$('#gl'),R;try{R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){return}
   var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100);cam.position.set(0,0,12);
@@ -886,7 +872,7 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
   var tc=D.createElement('canvas');tc.width=512;tc.height=178;var tx=tc.getContext('2d');
   function label(){tx.clearRect(0,0,512,178);tx.fillStyle='#14161f';tx.font='900 120px "Saira Extra Condensed","Arial Narrow",Impact,sans-serif';tx.textAlign='center';tx.textBaseline='middle';tx.fillText('NUMCLIC',256,92);tex.needsUpdate=true}
   var tex=new THREE.CanvasTexture(tc),lm=new THREE.MeshBasicMaterial({map:tex,transparent:true});label();
-  var lg=new Image();lg.onload=function(){tx.globalCompositeOperation='source-over';tx.clearRect(0,0,512,178);tx.drawImage(lg,0,0,512,178);tx.globalCompositeOperation='source-in';tx.fillStyle='#14161f';tx.fillRect(0,0,512,178);tx.globalCompositeOperation='source-over';tex.needsUpdate=true};lg.src='media/logo.png';
+  var lg=new Image();lg.onload=function(){tx.globalCompositeOperation='source-over';tx.clearRect(0,0,512,178);tx.drawImage(lg,0,0,512,178);tx.globalCompositeOperation='source-in';tx.fillStyle='#14161f';tx.fillRect(0,0,512,178);tx.globalCompositeOperation='source-over';tex.needsUpdate=true};lg.src='media/logo-s.webp';
   [1,-1].forEach(function(s){var pl=new THREE.Mesh(new THREE.PlaneGeometry(.92,.32),lm);pl.rotation.z=Math.PI/2;if(s<0)pl.rotation.y=Math.PI;pl.position.set(0,L2/2,.152*s);j2.add(pl)});
   /* peças hexagonais do tapete flutuando */
   var tiles=new THREE.Group(),hexG=new THREE.CylinderGeometry(.55,.55,.07,6),tm=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.5,transparent:true,opacity:0}),tl=[];scene.add(tiles);
@@ -909,6 +895,10 @@ footer b{font:900 1.375rem/1 var(--display);letter-spacing:.06em;color:var(--pap
     tl.forEach(function(h){h.rotation.x+=.003*h.userData.d;h.rotation.z+=.002;h.position.y=h.userData.y+Math.sin(t*h.userData.s+h.userData.d)*.4+(pp-.5)*h.userData.d*5});
     R.render(scene,cam)}
   requestAnimationFrame(frame);
+  }
+  var T3='media/lib/three.min.js';
+  function load3D(){if(window.THREE){boot3D();return}var sc=D.createElement('script');sc.src=T3;sc.async=true;sc.onload=boot3D;D.head.appendChild(sc)}
+  if(D.readyState==='complete')setTimeout(load3D,300);else addEventListener('load',function(){setTimeout(load3D,300)});
 })();
 </script>
 </body>
